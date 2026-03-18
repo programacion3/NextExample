@@ -1,0 +1,104 @@
+.section {
+    width: min(1100px, 100%);
+    display: grid;
+    gap: 16px;
+  }
+  
+  .heading {
+    display: grid;
+    gap: 8px;
+    text-align: left;
+  }
+  
+  .eyebrow {
+    margin: 0;
+    color: #7a8899;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  
+  .title {
+    margin: 0;
+    color: #0f172a;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1;
+  }
+  
+  .description {
+    margin: 0;
+    max-width: 60ch;
+    color: #475569;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  
+  .tableShell {
+    width: 100%;
+    overflow-x: auto;
+    padding: 8px;
+    border: 1px solid #dbe4ee;
+    border-radius: 24px;
+    background:
+      radial-gradient(circle at top left, rgba(14, 165, 233, 0.08), transparent 30%),
+      linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+  }
+  
+  .tableShell :global(table) {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .tableShell :global(thead) {
+    background: rgba(226, 232, 240, 0.55);
+  }
+  
+  .tableShell :global(th) {
+    padding: 14px 18px;
+    color: #475569;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-align: left;
+    text-transform: uppercase;
+  }
+  
+  .tableShell :global(td) {
+    padding: 18px;
+    border-top: 1px solid #e2e8f0;
+    color: #0f172a;
+    font-size: 0.96rem;
+  }
+  
+  .tableShell :global(tbody tr:hover) {
+    background: rgba(14, 165, 233, 0.05);
+  }
+  
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 88px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+  
+  .success {
+    color: #166534;
+    background: #dcfce7;
+  }
+  
+  .warning {
+    color: #92400e;
+    background: #fef3c7;
+  }
+  
+  .danger {
+    color: #991b1b;
+    background: #fee2e2;
+  }
+  
